@@ -147,7 +147,6 @@ class MyDataset_class(Dataset):
     def __len__(self):
         return  self.pos_num + self.neg_num
     def __getitem__(self, index):
-        # AMP 0 NAMP 1
         if self.pos_num > index:
             seq = self.pos_data[index]
             act = 0
