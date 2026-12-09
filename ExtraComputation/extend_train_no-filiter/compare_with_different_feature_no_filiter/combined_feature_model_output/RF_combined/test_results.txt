@@ -1,0 +1,16 @@
+Accuracy: 0.927253
+Precision: 0.933761
+Recall: 0.923890
+MCC: 0.854492
+roc_auc: 0.980012
+pr_auc: 0.982491
+
+              precision    recall  f1-score   support
+
+         pos     0.9338    0.9239    0.9288       473
+         neg     0.9205    0.9308    0.9256       448
+
+    accuracy                         0.9273       921
+   macro avg     0.9271    0.9273    0.9272       921
+weighted avg     0.9273    0.9273    0.9273       921
+

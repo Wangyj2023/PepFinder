@@ -1,0 +1,19 @@
+Best epoch: 143
+Best val acc: 0.878566
+
+Accuracy: 0.892508
+Precision: 0.897872
+Recall: 0.892178
+MCC: 0.784913
+roc_auc: 0.952677
+pr_auc: 0.945217
+
+              precision    recall  f1-score   support
+
+         pos     0.8979    0.8922    0.8950       473
+         neg     0.8869    0.8929    0.8899       448
+
+    accuracy                         0.8925       921
+   macro avg     0.8924    0.8925    0.8924       921
+weighted avg     0.8925    0.8925    0.8925       921
+
